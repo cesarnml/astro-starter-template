@@ -1,6 +1,6 @@
 # Clean Astro Starter Template
 
-Minimal Astro starter template with Tailwind CSS v4, ESLint, Prettier, and a lightweight shared layout for new frontend projects.
+Minimal Astro starter template with Tailwind CSS v4, TypeScript, Astro checks, ESLint, Prettier, and a lightweight shared layout for new frontend projects.
 
 This workspace is Bun-first. Use `bun install` and `bun run ...` for local development and AI-assisted setup.
 
@@ -35,12 +35,19 @@ bun run dev
 bun run build
 ```
 
+4. Validate the starter:
+
+```sh
+bun run verify
+```
+
 ## Starter Shape
 
 - `src/pages/index.astro` provides a simple landing page that explains the starter and template workflow.
 - `src/layouts/BaseLayout.astro` holds the shared document shell and default metadata.
 - `src/styles/global.css` loads Tailwind CSS globally.
 - `astro.config.mjs` configures Astro with the Tailwind Vite plugin.
+- `.prettierrc.mjs` enables Astro formatting and Tailwind class sorting.
 
 ## Scripts
 

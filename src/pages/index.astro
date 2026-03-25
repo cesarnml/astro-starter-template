@@ -4,7 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
   title="Clean Astro Starter Template"
-  description="Minimal Astro starter template with Tailwind CSS v4, ESLint, Prettier, and a lightweight shared layout."
+  description="Minimal Astro starter template with Tailwind CSS v4, TypeScript, Astro checks, ESLint, Prettier, and a lightweight shared layout."
 >
   <main
     class="mx-auto flex min-h-screen max-w-6xl flex-col gap-16 px-6 py-16 sm:px-10 lg:px-12"
@@ -22,13 +22,29 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           <h1
             class="max-w-4xl text-4xl font-semibold tracking-tight text-stone-50 sm:text-6xl"
           >
-            A clean Astro baseline for shipping new frontend projects faster.
+            A clean Astro baseline for shipping new projects without rebuilding
+            your frontend setup every time.
           </h1>
           <p class="max-w-2xl text-lg leading-8 text-stone-300">
-            Start from Astro 6 with Tailwind CSS v4, ESLint, Prettier, and a
-            minimal shared layout already wired in. Use it as a template when
-            you want a small, polished foundation without extra framework noise.
+            Start from Astro 6 with Tailwind CSS v4, TypeScript, Astro checks,
+            ESLint, Prettier, and a minimal shared layout already wired in. Use
+            it as a template when you want a small, polished foundation without
+            extra framework noise.
           </p>
+        </div>
+        <div class="flex flex-wrap gap-3 text-sm text-stone-300">
+          <span class="rounded-full border border-stone-800 px-3 py-1.5">
+            Bun-first
+          </span>
+          <span class="rounded-full border border-stone-800 px-3 py-1.5">
+            Astro 6
+          </span>
+          <span class="rounded-full border border-stone-800 px-3 py-1.5">
+            Tailwind v4
+          </span>
+          <span class="rounded-full border border-stone-800 px-3 py-1.5">
+            Ready to fork
+          </span>
         </div>
         <div class="flex flex-wrap gap-4">
           <a
@@ -57,10 +73,43 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         <ul class="mt-4 space-y-3 text-sm leading-6 text-stone-300">
           <li>Astro 6 with a lightweight shared layout</li>
           <li>Tailwind CSS v4 via <code>@tailwindcss/vite</code></li>
+          <li>
+            TypeScript and <code>astro check</code> for project validation
+          </li>
           <li>ESLint and Prettier configured for Astro files</li>
+          <li>Automatic Tailwind class sorting via Prettier</li>
           <li>Global stylesheet and minimal starter page structure</li>
           <li>Bun-friendly scripts for local development and checks</li>
         </ul>
+      </div>
+    </section>
+
+    <section
+      class="grid gap-6 rounded-[2rem] border border-stone-800 bg-stone-900/40 p-8 lg:grid-cols-[minmax(0,1fr)_18rem]"
+    >
+      <div class="space-y-3">
+        <p
+          class="text-sm font-semibold tracking-[0.24em] text-amber-300 uppercase"
+        >
+          Template Workflow
+        </p>
+        <h2 class="text-2xl font-semibold tracking-tight text-stone-50">
+          Clone it once, rename it fast, and move straight into feature work.
+        </h2>
+        <p class="max-w-2xl text-sm leading-7 text-stone-300">
+          This starter is intentionally narrow. It gives you a clean Astro app,
+          a shared layout, global Tailwind styles, and a validation flow that is
+          already in place, without bundling in a CMS, auth layer, or deployment
+          assumptions.
+        </p>
+      </div>
+      <div class="rounded-[1.5rem] border border-stone-800 bg-stone-950/70 p-5">
+        <p class="text-sm font-semibold text-stone-50">Best first edits</p>
+        <div class="mt-4 space-y-3 text-sm leading-6 text-stone-300">
+          <p>Rename the package and project metadata.</p>
+          <p>Replace this landing page with your own app framing.</p>
+          <p>Run <code>bun run verify</code> before the first commit.</p>
+        </div>
       </div>
     </section>
 
@@ -77,21 +126,19 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <article
         class="rounded-[2rem] border border-stone-800 bg-stone-900/50 p-6"
       >
-        <p class="text-sm font-semibold text-stone-50">2. Rename the starter</p>
+        <p class="text-sm font-semibold text-stone-50">2. Validate the setup</p>
         <p class="mt-3 text-sm leading-7 text-stone-300">
-          Update <code>package.json</code>, metadata, and this page so the new
-          project reflects your own app name and copy.
+          Use <code>bun run verify</code> to run Astro checks, linting, and Prettier
+          before you start changing the starter.
         </p>
       </article>
       <article
         class="rounded-[2rem] border border-stone-800 bg-stone-900/50 p-6"
       >
-        <p class="text-sm font-semibold text-stone-50">
-          3. Build from a clean base
-        </p>
+        <p class="text-sm font-semibold text-stone-50">3. Rename and build</p>
         <p class="mt-3 text-sm leading-7 text-stone-300">
-          Keep the starter lean, then add components, routes, and deployment
-          details only when the project actually needs them.
+          Update <code>package.json</code>, metadata, and this page so the new
+          project reflects your own app name, then build from a clean base.
         </p>
       </article>
     </section>
@@ -125,6 +172,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
         <p class="text-sm font-semibold text-stone-50">Core scripts</p>
         <div class="mt-4 space-y-3 text-sm text-stone-300">
           <p><code>bun run dev</code></p>
+          <p><code>bun run check</code></p>
+          <p><code>bun run verify</code></p>
+          <p><code>bun run clean</code></p>
           <p><code>bun run build</code></p>
           <p><code>bun run preview</code></p>
           <p><code>bun run lint</code></p>
