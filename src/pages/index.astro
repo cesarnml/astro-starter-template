@@ -3,8 +3,143 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
 <BaseLayout
-	title="Astro + Sanity Learning Blog"
-	description="A tutorial project for learning Sanity as a headless CMS with Astro."
+  title="Clean Astro Starter Template"
+  description="Minimal Astro starter template with Tailwind CSS v4, ESLint, Prettier, and a lightweight shared layout."
 >
-		<h1 class="font-mono text-red-500">Astro</h1>
+  <main
+    class="mx-auto flex min-h-screen max-w-6xl flex-col gap-16 px-6 py-16 sm:px-10 lg:px-12"
+  >
+    <section
+      class="grid gap-10 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-end"
+    >
+      <div class="space-y-6">
+        <p
+          class="text-sm font-semibold tracking-[0.3em] text-amber-300 uppercase"
+        >
+          Clean Starter
+        </p>
+        <div class="space-y-4">
+          <h1
+            class="max-w-4xl text-4xl font-semibold tracking-tight text-stone-50 sm:text-6xl"
+          >
+            A clean Astro baseline for shipping new frontend projects faster.
+          </h1>
+          <p class="max-w-2xl text-lg leading-8 text-stone-300">
+            Start from Astro 6 with Tailwind CSS v4, ESLint, Prettier, and a
+            minimal shared layout already wired in. Use it as a template when
+            you want a small, polished foundation without extra framework noise.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-4">
+          <a
+            class="rounded-full bg-amber-300 px-5 py-3 text-sm font-semibold text-stone-950 transition hover:bg-amber-200"
+            href="https://docs.astro.build"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Astro Docs
+          </a>
+          <a
+            class="rounded-full border border-stone-700 px-5 py-3 text-sm font-semibold text-stone-100 transition hover:border-stone-500 hover:bg-stone-900"
+            href="https://tailwindcss.com/docs/installation/framework-guides/astro"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Tailwind Setup
+          </a>
+        </div>
+      </div>
+
+      <div
+        class="rounded-[2rem] border border-stone-800 bg-stone-900/70 p-6 shadow-2xl shadow-black/20"
+      >
+        <p class="text-sm font-semibold text-stone-50">Starter includes</p>
+        <ul class="mt-4 space-y-3 text-sm leading-6 text-stone-300">
+          <li>Astro 6 with a lightweight shared layout</li>
+          <li>Tailwind CSS v4 via <code>@tailwindcss/vite</code></li>
+          <li>ESLint and Prettier configured for Astro files</li>
+          <li>Global stylesheet and minimal starter page structure</li>
+          <li>Bun-friendly scripts for local development and checks</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="grid gap-6 md:grid-cols-3">
+      <article
+        class="rounded-[2rem] border border-stone-800 bg-stone-900/50 p-6"
+      >
+        <p class="text-sm font-semibold text-stone-50">1. Install and run</p>
+        <p class="mt-3 text-sm leading-7 text-stone-300">
+          Run <code>bun install</code>, then <code>bun run dev</code> to start the
+          local Astro app.
+        </p>
+      </article>
+      <article
+        class="rounded-[2rem] border border-stone-800 bg-stone-900/50 p-6"
+      >
+        <p class="text-sm font-semibold text-stone-50">2. Rename the starter</p>
+        <p class="mt-3 text-sm leading-7 text-stone-300">
+          Update <code>package.json</code>, metadata, and this page so the new
+          project reflects your own app name and copy.
+        </p>
+      </article>
+      <article
+        class="rounded-[2rem] border border-stone-800 bg-stone-900/50 p-6"
+      >
+        <p class="text-sm font-semibold text-stone-50">
+          3. Build from a clean base
+        </p>
+        <p class="mt-3 text-sm leading-7 text-stone-300">
+          Keep the starter lean, then add components, routes, and deployment
+          details only when the project actually needs them.
+        </p>
+      </article>
+    </section>
+
+    <section class="grid gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)]">
+      <div
+        class="rounded-[2rem] border border-stone-800 bg-gradient-to-br from-stone-900 via-stone-900 to-stone-950 p-8"
+      >
+        <p
+          class="text-sm font-semibold tracking-[0.24em] text-amber-300 uppercase"
+        >
+          Starter Shape
+        </p>
+        <div class="mt-5 space-y-4 text-sm leading-7 text-stone-300">
+          <p>
+            <code>src/pages/index.astro</code> is the first place to reshape the starter
+            into your project.
+          </p>
+          <p>
+            <code>src/layouts/BaseLayout.astro</code> keeps the shared document shell
+            and metadata defaults in one place.
+          </p>
+          <p>
+            <code>src/styles/global.css</code> loads Tailwind globally so you can
+            move straight into building UI.
+          </p>
+        </div>
+      </div>
+
+      <div class="rounded-[2rem] border border-stone-800 bg-stone-900/50 p-8">
+        <p class="text-sm font-semibold text-stone-50">Core scripts</p>
+        <div class="mt-4 space-y-3 text-sm text-stone-300">
+          <p><code>bun run dev</code></p>
+          <p><code>bun run build</code></p>
+          <p><code>bun run preview</code></p>
+          <p><code>bun run lint</code></p>
+          <p><code>bun run prettier:check</code></p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-stone-800 pt-6 text-sm text-stone-400">
+      Released under the <a
+        class="text-stone-200 underline underline-offset-4"
+        href="https://opensource.org/license/mit"
+        target="_blank"
+        rel="noreferrer">MIT License</a
+      >.
+    </footer>
+  </main>
 </BaseLayout>

@@ -1,101 +1,72 @@
-# Astro + Tailwind + ESLint + Prettier Starter
+# Clean Astro Starter Template
 
-This repository is a reusable Astro starter template for quickly bootstrapping new projects with a clean frontend baseline.
+Minimal Astro starter template with Tailwind CSS v4, ESLint, Prettier, and a lightweight shared layout for new frontend projects.
 
-## Included
+This workspace is Bun-first. Use `bun install` and `bun run ...` for local development and AI-assisted setup.
 
-- Astro
+## Includes
+
+- Astro 6
 - Tailwind CSS v4 via `@tailwindcss/vite`
+- TypeScript and `astro check` for Astro project validation
 - Prettier with `prettier-plugin-astro`
-- ESLint with `eslint-plugin-astro`
-- Astro accessibility lint rules
-- A minimal shared `BaseLayout`
-- Bun-based scripts and lockfile
+- `prettier-plugin-tailwindcss` for Tailwind class sorting
+- ESLint with `eslint-plugin-astro` and accessibility rules
+- Shared `BaseLayout` and global stylesheet
+- Bun lockfile and Bun-friendly scripts
 
-## Current Structure
+## Quick Start
 
-This starter is intentionally lightweight. It includes:
-
-- a minimal Astro page in `src/pages/`
-- a reusable layout in `src/layouts/BaseLayout.astro`
-- global Tailwind styles in `src/styles/global.css`
-- formatting and linting config for Astro files
-
-It does not yet include:
-
-- component libraries
-- CMS integration
-- authentication
-- testing frameworks
-- deployment configuration
-
-## Using as a Template
-
-This repository is intended to be reusable as a personal GitHub template for new Astro projects.
-
-Typical workflow:
-
-1. mark the repository as a GitHub template
-2. create a new repository from this template
-3. rename the project in `package.json`
-4. update the README, page metadata, and layout defaults for the new project
-5. start feature-specific work from a clean baseline
-
-Using a template repository keeps the starter files while giving each new project its own clean Git history.
-
-## Scripts
-
-Install dependencies:
+1. Install dependencies:
 
 ```sh
 bun install
 ```
 
-Start the local development server:
+2. Start the local development server:
 
 ```sh
 bun run dev
 ```
 
-Build the site:
+3. Build the site:
 
 ```sh
 bun run build
 ```
 
-Preview the production build locally:
+## Starter Shape
+
+- `src/pages/index.astro` provides a simple landing page that explains the starter and template workflow.
+- `src/layouts/BaseLayout.astro` holds the shared document shell and default metadata.
+- `src/styles/global.css` loads Tailwind CSS globally.
+- `astro.config.mjs` configures Astro with the Tailwind Vite plugin.
+
+## Scripts
 
 ```sh
+bun run dev
+bun run check
+bun run clean
+bun run verify
+bun run build
 bun run preview
-```
-
-Run ESLint:
-
-```sh
 bun run lint
-```
-
-Check formatting:
-
-```sh
 bun run prettier:check
-```
-
-Format files:
-
-```sh
 bun run prettier:format
 ```
 
-## Conventions
+## Using as a Template
 
-- Use Conventional Commit syntax for commit messages.
-- Keep shared document markup in `BaseLayout`.
-- Keep formatter and linting configuration close to Astro defaults unless there is a clear project need.
-- Use Bun for dependency management and scripts in this starter.
+This repository is intended to be used as a clean starting point for new Astro projects.
 
-Examples:
+Typical workflow:
 
-- `feat: add blog post card component`
-- `fix: correct layout metadata handling`
-- `docs: update starter README`
+1. Create a new repository from this template.
+2. Rename the project in `package.json`.
+3. Update the page metadata, landing page copy, and README for the new project.
+4. Start building features from a lightweight baseline.
+
+## License
+
+This project is licensed under the [MIT License](./LICENSE).

@@ -1,9 +1,8 @@
 {
   "workbench.colorTheme": "Neon City",
   "workbench.colorCustomizations": {
-    "contrastBorder": "#FF1EFF",
-    "sideBar.border": "#FF1EFF",
-    "focusBorder": "#00FF87",
-    "notebook.cellBorderColor": "#C600C6"
+    "contrastBorder": "#00F7FF",
+    "focusBorder": "#FF3DAC",
+    "notebook.cellBorderColor": "#00ACC1"
   }
 }
